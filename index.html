@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f9d8ec">
+  <title>A Little Surprise for Kumari 💗</title>
+  <style>
+    :root { --pink:#f6b8d8; --deep:#9b4c91; --lav:#e9dcff; --ink:#563b59; --paper:#fffafd; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); font-family:Georgia, "Times New Roman", serif;
+      background:linear-gradient(145deg,#fff0f7,#f2eaff 55%,#fff7fb); }
+    button,input { font:inherit; }
+    .hidden { display:none !important; }
+    .wrap { width:min(920px,92%); margin:auto; }
+    header { text-align:center; padding:42px 12px 22px; }
+    h1 { font-size:clamp(2rem,6vw,3.5rem); margin:8px 0; color:#a64f91; }
+    h2 { color:#9b4c91; font-size:clamp(1.5rem,4vw,2rem); }
+    p { line-height:1.65; }
+    .eyebrow { letter-spacing:.12em; text-transform:uppercase; font:600 .75rem Arial,sans-serif; color:#a66a9e; }
+    .card { background:rgba(255,255,255,.83); border:1px solid #f1d6e9; border-radius:24px;
+      padding:24px; box-shadow:0 12px 35px rgba(132,75,125,.09); margin:18px 0; }
+    .center { text-align:center; }
+    .btn { border:0; border-radius:999px; padding:12px 20px; color:white; cursor:pointer;
+      background:linear-gradient(100deg,#d96ca9,#9d78d8); box-shadow:0 5px 14px #d9b4d4; }
+    .btn.secondary { background:#f0e3f5; color:#814b83; box-shadow:none; }
+    input[type=password] { width:min(300px,100%); border:1px solid #e6c9e2; border-radius:12px;
+      padding:13px; margin:10px 5px; background:white; color:var(--ink); }
+    .error { color:#b43e70; min-height:1.4em; }
+    nav { display:flex; flex-wrap:wrap; gap:9px; justify-content:center; margin:20px 0; }
+    nav a { color:#854b85; text-decoration:none; background:#fff9ff; padding:9px 13px;
+      border:1px solid #efd9ed; border-radius:999px; font: .9rem Arial,sans-serif; }
+    .hero { text-align:center; padding:28px 18px; }
+    .heart { font-size:2rem; animation:float 2.5s ease-in-out infinite; display:inline-block; }
+    @keyframes float { 50% { transform:translateY(-8px) rotate(8deg); } }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:15px; }
+    .memory { overflow:hidden; border-radius:18px; background:#fff; border:1px solid #eed7e9; padding:10px; }
+    .photo { width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:12px; background:linear-gradient(135deg,#f8c9df,#d9cafa); display:block; }
+    .memory h3 { margin:12px 5px 4px; color:#98528f; }
+    .memory p { margin:4px 5px 10px; font-size:.95rem; }
+    .timeline { border-left:3px solid #e7b9dc; margin:20px 0 10px 12px; padding-left:20px; }
+    .moment { position:relative; margin:0 0 22px; }
+    .moment:before { content:""; position:absolute; left:-28px; top:5px; width:12px; height:12px;
+      border-radius:50%; background:#bd79bd; border:3px solid #f8e5f3; }
+    .gift-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; }
+    .gift { min-height:120px; border:1px dashed #d69aca; border-radius:18px; background:#fff7fd;
+      color:#8e508b; cursor:pointer; padding:16px; }
+    .gift span { display:block; font-size:2rem; margin-bottom:8px; }
+    .letter { background:#fff8fc; border:1px dashed #d7a8cb; border-radius:18px; padding:22px; white-space:pre-line; }
+    footer { text-align:center; padding:35px 10px 45px; color:#986b94; }
+    @media (max-width:520px) { .card { padding:18px; } nav a { font-size:.8rem; } }
+  </style>
+</head>
+<body>
+  <!-- PASSWORD GATE: change the example password below in the JavaScript section. -->
+  <section id="gate" class="wrap">
+    <header><div class="heart">💗</div><p class="eyebrow">A tiny surprise made just for you</p>
+      <h1>For Kumari Dong</h1><p>Enter your special date to open your surprise.</p></header>
+    <div class="card center">
+      <h2>Our little secret 🔐</h2>
+      <p>Hint: your birthday, written as DDMM.</p>
+      <form id="unlockForm">
+        <input id="pass" type="password" inputmode="numeric" placeholder="Enter birthday (DDMM)" aria-label="Birthday password" required>
+        <br><button class="btn" type="submit">Open my surprise 💌</button>
+      </form>
+      <p id="error" class="error" aria-live="polite"></p>
+      <small>Tip: the password is a playful gate, not strong website security.</small>
+    </div>
+  </section>
+
+  <main id="site" class="hidden">
+    <header class="wrap">
+      <div class="heart">🌷</div><p class="eyebrow">A page full of little things</p>
+      <h1>Hi, Kumari Dong! 💕</h1>
+      <p>Here’s a little corner of the internet made to celebrate you.</p>
+      <button class="btn secondary" id="musicBtn">♪ Play our music</button>
+      <!-- Put your own MP3 at music/our-song.mp3. Use music you have permission to share. -->
+      <audio id="music" loop preload="none"><source src="music/our-song.mp3" type="audio/mpeg"></audio>
+    </header>
+    <nav class="wrap" aria-label="Page sec
